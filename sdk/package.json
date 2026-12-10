@@ -1,16 +1,9 @@
 {
-  "name": "@technosoft-nexus/niladb-js",
+  "name": "@technosoft/niladb",
   "version": "0.1.0",
   "description": "Official JavaScript client for NilaDB Serverless",
   "main": "index.js",
-  "keywords": [
-    "database",
-    "serverless",
-    "niladb",
-    "baas",
-    "kv",
-    "realtime"
-  ],
+  "keywords": ["database", "serverless", "niladb", "baas", "kv", "realtime"],
   "author": "Technosoft Nexus International Telecommunications India Private Limited",
   "license": "MIT"
 }
